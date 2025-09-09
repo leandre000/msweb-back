@@ -8,8 +8,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # Build output
@@ -20,7 +18,6 @@ build/
 *.tsbuildinfo
 
 # IDE/Editor settings
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -30,3 +27,4 @@ build/
 # OS files
 .DS_Store
 Thumbs.db
+config.bat
